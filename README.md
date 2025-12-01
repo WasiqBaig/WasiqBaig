@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @WasiqBaig
-- 👀 I’m interested in website developing
-- 🌱 I’m currently learning information technology
+- 👀 I’m interested in Website Development , Ai development engineering , Machine learning.
+- 🌱 I’m currently Study Bachelors of Information technology
 - 💞️ I’m looking to collaborate on github
 - 📫 How to reach me www.wasiq.wuaze.com
 
